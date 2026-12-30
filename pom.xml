@@ -219,11 +219,12 @@
             <version>5.1.2</version>
         </dependency>
         <!-- web-push 5.1.2 declares jose4j with runtime scope, but PushNotificationService catches
-             JoseException, so it has to be on the compile classpath. Keep the version web-push resolves. -->
+             JoseException, so it has to be on the compile classpath. 0.9.7 rather than the 0.7.9 web-push
+             resolves, because 0.7.9 has high-severity advisories (GHSA-3677-xxcr-wjqv, GHSA-7g24-qg88-p43q). -->
         <dependency>
             <groupId>org.bitbucket.b_c</groupId>
             <artifactId>jose4j</artifactId>
-            <version>0.7.9</version>
+            <version>0.9.7</version>
         </dependency>
         <dependency>
             <groupId>org.bouncycastle</groupId>
